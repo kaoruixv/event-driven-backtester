@@ -6,7 +6,7 @@ job pulls fresh market data, re-runs the backtest, and republishes the
 tearsheet automatically, with no manual trigger required.
 
 **Live tearsheet:** published to GitHub Pages from `/reports` after every
-scheduled run → `https://<username>.github.io/event-driven-backtester/`
+scheduled run → `https://kaoruixv.github.io/event-driven-backtester/`
 
 ---
 
